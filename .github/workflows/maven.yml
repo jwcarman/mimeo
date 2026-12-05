@@ -54,10 +54,13 @@ jobs:
         key: ${{ runner.os }}-sonar
         restore-keys: ${{ runner.os }}-sonar
     # Secretless: GitHub's OIDC token is exchanged for a short-lived token scoped to this project.
-    # Fork PRs get no id-token permission, so they build without the analysis instead of failing.
+    # Fork and Dependabot PRs get no id-token, so they build without the analysis instead of failing.
     - name: Authenticate to SonarQube Cloud
       id: auth
-      if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+      if: >-
+        github.actor != 'dependabot[bot]' &&
+        (github.event_name != 'pull_request' ||
+         github.event.pull_request.head.repo.full_name == github.repository)
       uses: SonarSource/sonarqube-auth-action@b372e2c2930aadfcc4f4399446da1e12772709ad # v1.2
     - name: Build with Maven
       env:
