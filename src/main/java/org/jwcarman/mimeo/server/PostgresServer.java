@@ -36,20 +36,26 @@ public final class PostgresServer {
   private final String adminUrl;
   private final String username;
   private final String password;
-  private final boolean external;
+
+  /** The container Mimeo started, or null when the server is external. */
+  private final PostgreSQLContainer container;
+
   private final List<String> templates = new ArrayList<>();
   private final List<String> copies = new ArrayList<>();
 
-  private PostgresServer(String adminUrl, String username, String password, boolean external) {
+  private PostgresServer(
+      String adminUrl, String username, String password, PostgreSQLContainer container) {
     this.adminUrl = adminUrl;
     this.username = username;
     this.password = password;
-    this.external = external;
+    this.container = container;
   }
 
-  /** Starts a container with the settings' image and connection limit. Ryuk removes it. */
+  /**
+   * Starts a container with the settings' image and connection limit. It serves the whole run, and
+   * Ryuk removes it when the JVM exits; a container that fails to start is closed at once.
+   */
   public static PostgresServer container(ServerSettings settings) {
-    // Never closed here: it serves the whole run, and Ryuk removes it when the JVM exits.
     var container =
         new PostgreSQLContainer(settings.image())
             .withCommand(
@@ -58,14 +64,19 @@ public final class PostgresServer {
                 "fsync=off",
                 "-c",
                 "max_connections=" + settings.maxConnections());
-    container.start();
+    try {
+      container.start();
+    } catch (RuntimeException e) {
+      container.close();
+      throw e;
+    }
     return new PostgresServer(
-        container.getJdbcUrl(), container.getUsername(), container.getPassword(), false);
+        container.getJdbcUrl(), container.getUsername(), container.getPassword(), container);
   }
 
   /** A server Mimeo did not start. */
   public static PostgresServer external(ServerSettings.External external) {
-    return new PostgresServer(external.url(), external.username(), external.password(), true);
+    return new PostgresServer(external.url(), external.username(), external.password(), null);
   }
 
   /** The JDBC URL of a database on this server: the admin URL with its database replaced. */
@@ -86,7 +97,7 @@ public final class PostgresServer {
 
   /** Whether Mimeo did not start this server. */
   public boolean isExternal() {
-    return external;
+    return container == null;
   }
 
   /** Creates an empty database, remembered as a template. */

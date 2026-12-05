@@ -31,7 +31,7 @@ import org.springframework.core.env.ConfigurableEnvironment;
  */
 public final class Templates {
 
-  private static final Map<TemplateKey, Built> TEMPLATES = new HashMap<>();
+  private static final Map<TemplateKey, Built> BUILT = new HashMap<>();
 
   private static final List<String> LIQUIBASE_CONNECTION =
       List.of("spring.liquibase.url", "spring.liquibase.user", "spring.liquibase.password");
@@ -43,7 +43,7 @@ public final class Templates {
     refuseOwnLiquibaseConnection(environment);
     var server = Servers.server();
     var key = TemplateKey.of(environment);
-    var built = TEMPLATES.computeIfAbsent(key, k -> build(server, environment));
+    var built = BUILT.computeIfAbsent(key, k -> build(server, environment));
     if (built.failure() != null) {
       throw new IllegalStateException(
           "Couldn't build the Mimeo template database for " + key, built.failure());

@@ -35,11 +35,11 @@ import java.util.Properties;
  */
 public record ServerSettings(String image, int maxConnections, Optional<External> external) {
 
-  static final String URL = "mimeo.server.url";
-  static final String USERNAME = "mimeo.server.username";
-  static final String PASSWORD = "mimeo.server.password";
-  static final String IMAGE = "mimeo.postgres.image";
-  static final String MAX_CONNECTIONS = "mimeo.postgres.max-connections";
+  static final String URL_PROPERTY = "mimeo.server.url";
+  static final String USERNAME_PROPERTY = "mimeo.server.username";
+  static final String PASSWORD_PROPERTY = "mimeo.server.password";
+  static final String IMAGE_PROPERTY = "mimeo.postgres.image";
+  static final String MAX_CONNECTIONS_PROPERTY = "mimeo.postgres.max-connections";
 
   static final String DEFAULT_IMAGE = "postgres:17";
   static final int DEFAULT_MAX_CONNECTIONS = 200;
@@ -68,13 +68,21 @@ public record ServerSettings(String image, int maxConnections, Optional<External
   public static ServerSettings load(
       Map<String, String> systemProperties, Map<String, String> environment, Properties file) {
     var sources = new Sources(systemProperties, environment, file);
-    var image = sources.get(IMAGE).orElse(DEFAULT_IMAGE);
+    var image = sources.get(IMAGE_PROPERTY).orElse(DEFAULT_IMAGE);
     var maxConnections =
-        sources.get(MAX_CONNECTIONS).map(Integer::parseInt).orElse(DEFAULT_MAX_CONNECTIONS);
+        sources
+            .get(MAX_CONNECTIONS_PROPERTY)
+            .map(Integer::parseInt)
+            .orElse(DEFAULT_MAX_CONNECTIONS);
     var external =
         sources
-            .get(URL)
-            .map(url -> new External(url, sources.required(USERNAME), sources.required(PASSWORD)));
+            .get(URL_PROPERTY)
+            .map(
+                url ->
+                    new External(
+                        url,
+                        sources.required(USERNAME_PROPERTY),
+                        sources.required(PASSWORD_PROPERTY)));
     return new ServerSettings(image, maxConnections, external);
   }
 
@@ -109,7 +117,7 @@ public record ServerSettings(String image, int maxConnections, Optional<External
                           + " (or "
                           + environmentName(key)
                           + ") must be set when "
-                          + URL
+                          + URL_PROPERTY
                           + " is set"));
     }
 
