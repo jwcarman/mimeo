@@ -1,0 +1,26 @@
+# Changelog
+
+All notable changes to mimeo are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and mimeo uses
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- `@MimeoDatabase` gives a Spring test context its own copy of a Postgres template database,
+  migrated once per test run by the application's own migration auto-configurations, through
+  `spring.datasource.*`; the application keeps its own data source and pool.
+- `Mimeo.newDatabase()` for tests that start the application themselves.
+- One Postgres per JVM: a Testcontainers container (`mimeo.postgres.image`,
+  `mimeo.postgres.max-connections`) or an external server (`mimeo.server.*`), whose databases
+  are dropped when the JVM exits.
+- Migration libraries add their auto-configurations to
+  `META-INF/spring/org.jwcarman.mimeo.MigrationAutoConfiguration.imports`.
+- Test pools default to 4 connections and no idle connections.
+- Contexts that set `spring.liquibase.url|user|password`, define a `JdbcConnectionDetails` bean
+  or are processed by Spring AOT are refused with a message naming the setting.
+
+### Requirements
+
+- Java 25, Spring Boot 4.1 or later, Testcontainers 2, PostgreSQL 13 or later.
