@@ -30,14 +30,6 @@ public final class Servers {
     return Holder.SERVER;
   }
 
-  private static void dropQuietly(PostgresServer server) {
-    try {
-      server.dropCreatedDatabases();
-    } catch (IllegalStateException e) {
-      LOG.debug("Couldn't drop every database Mimeo created", e);
-    }
-  }
-
   private static final class Holder {
     static final PostgresServer SERVER = start(ServerSettings.load());
 
@@ -50,6 +42,14 @@ public final class Servers {
       // forces.
       Runtime.getRuntime().addShutdownHook(new Thread(() -> dropQuietly(server), "mimeo-cleanup"));
       return server;
+    }
+
+    private static void dropQuietly(PostgresServer server) {
+      try {
+        server.dropCreatedDatabases();
+      } catch (IllegalStateException e) {
+        LOG.debug("Couldn't drop every database Mimeo created", e);
+      }
     }
   }
 }

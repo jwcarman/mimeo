@@ -53,9 +53,16 @@ public final class PostgresServer {
 
   /**
    * Starts a container with the settings' image and connection limit. It serves the whole run, and
-   * Ryuk removes it when the JVM exits; a container that fails to start is closed at once.
+   * Ryuk removes it when the JVM exits.
    */
   public static PostgresServer container(ServerSettings settings) {
+    var container = started(settings);
+    return new PostgresServer(
+        container.getJdbcUrl(), container.getUsername(), container.getPassword(), container);
+  }
+
+  /** A started container, handed to the caller; one that fails to start is closed at once. */
+  private static PostgreSQLContainer started(ServerSettings settings) {
     var container =
         new PostgreSQLContainer(settings.image())
             .withCommand(
@@ -70,8 +77,7 @@ public final class PostgresServer {
       container.close();
       throw e;
     }
-    return new PostgresServer(
-        container.getJdbcUrl(), container.getUsername(), container.getPassword(), container);
+    return container;
   }
 
   /** A server Mimeo did not start. */
