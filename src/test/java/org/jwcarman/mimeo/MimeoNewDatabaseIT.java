@@ -16,6 +16,7 @@
 package org.jwcarman.mimeo;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatIllegalStateException;
 
 import java.sql.DriverManager;
 import java.sql.SQLException;
@@ -70,5 +71,17 @@ class MimeoNewDatabaseIT {
 
     assertThat(changes).isPositive();
     assertThat(count(database, "SELECT count(*) FROM databasechangelog")).isEqualTo(changes);
+  }
+
+  @Test
+  void a_liquibase_url_in_the_default_environment_is_refused() {
+    System.setProperty("spring.liquibase.url", "jdbc:postgresql://elsewhere/db");
+    try {
+      assertThatIllegalStateException()
+          .isThrownBy(Mimeo::newDatabase)
+          .withMessageStartingWith("spring.liquibase.url is set");
+    } finally {
+      System.clearProperty("spring.liquibase.url");
+    }
   }
 }

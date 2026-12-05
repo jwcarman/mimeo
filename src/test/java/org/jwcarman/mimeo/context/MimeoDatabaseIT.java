@@ -28,9 +28,11 @@ import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
 import org.jwcarman.mimeo.MimeoDatabase;
 import org.jwcarman.mimeo.fixture.FixtureApplication;
+import org.springframework.boot.jdbc.test.autoconfigure.JdbcTest;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.ApplicationContext;
 import org.springframework.test.annotation.DirtiesContext.HierarchyMode;
+import org.springframework.test.context.ContextConfiguration;
 import org.springframework.test.context.TestContextManager;
 import org.springframework.test.context.TestPropertySource;
 
@@ -109,6 +111,11 @@ class MimeoDatabaseIT {
       properties = {"spring.main.lazy-initialization=true", "spring.liquibase.enabled=false"})
   static class Unannotated {}
 
+  @JdbcTest
+  @ContextConfiguration(classes = FixtureApplication.class)
+  @MimeoDatabase
+  static class Slice {}
+
   @Nested
   class An_annotated_context {
 
@@ -175,6 +182,17 @@ class MimeoDatabaseIT {
     @Test
     void on_the_enclosing_class_of_a_nested_class() {
       assertThat(database(Enclosing.Inner.class)).matches(DATABASE);
+    }
+  }
+
+  @Nested
+  class A_test_slice {
+
+    @Test
+    void keeps_mimeos_database_instead_of_an_embedded_one() {
+      assertThat(database(Slice.class)).matches(DATABASE);
+      assertThat(context(Slice.class).getBean(DataSource.class))
+          .isInstanceOf(HikariDataSource.class);
     }
   }
 

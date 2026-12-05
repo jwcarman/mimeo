@@ -15,11 +15,8 @@
  */
 package org.jwcarman.mimeo.context;
 
-import java.util.List;
-
 import org.springframework.beans.factory.config.BeanFactoryPostProcessor;
 import org.springframework.boot.jdbc.autoconfigure.JdbcConnectionDetails;
-import org.springframework.core.env.Environment;
 
 /**
  * Setups Mimeo can't serve, refused with a message naming the setting rather than left to send the
@@ -27,26 +24,11 @@ import org.springframework.core.env.Environment;
  */
 final class ConflictingSettings {
 
-  private static final List<String> LIQUIBASE_CONNECTION =
-      List.of("spring.liquibase.url", "spring.liquibase.user", "spring.liquibase.password");
-
   /** Boot's own connection details, read from {@code spring.datasource.*}: not public. */
   private static final String PROPERTIES_CONNECTION_DETAILS =
       "org.springframework.boot.jdbc.autoconfigure.PropertiesJdbcConnectionDetails";
 
   private ConflictingSettings() {}
-
-  /** Refuses a Liquibase that connects on its own. */
-  static void checkProperties(Environment environment) {
-    for (var property : LIQUIBASE_CONNECTION) {
-      if (environment.containsProperty(property)) {
-        throw new IllegalStateException(
-            property
-                + " is set, so Liquibase would not migrate the database Mimeo gives this test"
-                + " context. Remove it from the test's settings, or the context's @MimeoDatabase.");
-      }
-    }
-  }
 
   /**
    * Refuses Spring AOT test processing: a context built at build time would lose the database Mimeo

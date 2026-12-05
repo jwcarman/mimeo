@@ -39,7 +39,6 @@ final class MimeoContextCustomizer implements ContextCustomizer {
       ConfigurableApplicationContext context, MergedContextConfiguration configuration) {
     var environment = context.getEnvironment();
     ConflictingSettings.checkAot();
-    ConflictingSettings.checkProperties(environment);
     context.addBeanFactoryPostProcessor(ConflictingSettings.connectionDetailsCheck());
     var copy = Templates.copyOf(environment);
     var server = Servers.server();
@@ -56,7 +55,11 @@ final class MimeoContextCustomizer implements ContextCustomizer {
             "mimeo-defaults",
             Map.of(
                 "spring.datasource.hikari.maximum-pool-size", "4",
-                "spring.datasource.hikari.minimum-idle", "0")));
+                "spring.datasource.hikari.minimum-idle", "0",
+                // Test slices (@JdbcTest, @DataJpaTest) would otherwise swap the copy for an
+                // embedded database; an explicit @AutoConfigureTestDatabase(replace = ...) still
+                // wins.
+                "spring.test.database.replace", "none")));
   }
 
   @Override

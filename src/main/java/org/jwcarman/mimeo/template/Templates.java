@@ -16,6 +16,7 @@
 package org.jwcarman.mimeo.template;
 
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 
 import org.jwcarman.mimeo.server.DatabaseNames;
@@ -32,10 +33,14 @@ public final class Templates {
 
   private static final Map<TemplateKey, Built> TEMPLATES = new HashMap<>();
 
+  private static final List<String> LIQUIBASE_CONNECTION =
+      List.of("spring.liquibase.url", "spring.liquibase.user", "spring.liquibase.password");
+
   private Templates() {}
 
   /** A new copy of the template for this environment's migration setup: its database name. */
   public static synchronized String copyOf(ConfigurableEnvironment environment) {
+    refuseOwnLiquibaseConnection(environment);
     var server = Servers.server();
     var key = TemplateKey.of(environment);
     var built = TEMPLATES.computeIfAbsent(key, k -> build(server, environment));
@@ -46,6 +51,18 @@ public final class Templates {
     var copy = DatabaseNames.copy();
     server.copyDatabase(built.name(), copy);
     return copy;
+  }
+
+  /** A Liquibase that connects on its own would migrate some other database, not the template. */
+  private static void refuseOwnLiquibaseConnection(ConfigurableEnvironment environment) {
+    for (var property : LIQUIBASE_CONNECTION) {
+      if (environment.containsProperty(property)) {
+        throw new IllegalStateException(
+            property
+                + " is set, so Liquibase would migrate another database instead of Mimeo's"
+                + " template. Remove it from the test's settings.");
+      }
+    }
   }
 
   private static Built build(PostgresServer server, ConfigurableEnvironment environment) {
