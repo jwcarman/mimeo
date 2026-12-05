@@ -16,6 +16,7 @@
 package org.jwcarman.mimeo.server;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -157,6 +158,14 @@ class PostgresServerIT {
         assertThat(rows.getString(1)).isEqualTo("150");
       }
       assertThat(server.isExternal()).isFalse();
+    }
+
+    @Test
+    void a_container_that_fails_to_start_rethrows_the_failure() {
+      var settings = new ServerSettings("postgres:0-mimeo-no-such-tag", 10, Optional.empty());
+
+      assertThatThrownBy(() -> PostgresServer.container(settings))
+          .isInstanceOf(RuntimeException.class);
     }
   }
 }

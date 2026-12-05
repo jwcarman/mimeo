@@ -15,6 +15,8 @@
  */
 package org.jwcarman.mimeo.server;
 
+import java.util.function.Consumer;
+
 import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
 
@@ -30,26 +32,31 @@ public final class Servers {
     return Holder.SERVER;
   }
 
+  /**
+   * The server the settings name: a container Mimeo starts, or an external one whose databases a
+   * shutdown hook, handed to {@code shutdownHooks}, drops.
+   */
+  static PostgresServer start(ServerSettings settings, Consumer<Thread> shutdownHooks) {
+    if (settings.external().isEmpty()) {
+      return PostgresServer.container(settings);
+    }
+    var server = PostgresServer.external(settings.external().get());
+    // Shutdown hooks run in no fixed order, so contexts may still hold connections: the drop
+    // forces.
+    shutdownHooks.accept(new Thread(() -> dropQuietly(server), "mimeo-cleanup"));
+    return server;
+  }
+
+  private static void dropQuietly(PostgresServer server) {
+    try {
+      server.dropCreatedDatabases();
+    } catch (IllegalStateException e) {
+      LOG.debug("Couldn't drop every database Mimeo created", e);
+    }
+  }
+
   private static final class Holder {
-    static final PostgresServer SERVER = start(ServerSettings.load());
-
-    private static PostgresServer start(ServerSettings settings) {
-      if (settings.external().isEmpty()) {
-        return PostgresServer.container(settings);
-      }
-      var server = PostgresServer.external(settings.external().get());
-      // Shutdown hooks run in no fixed order, so contexts may still hold connections: the drop
-      // forces.
-      Runtime.getRuntime().addShutdownHook(new Thread(() -> dropQuietly(server), "mimeo-cleanup"));
-      return server;
-    }
-
-    private static void dropQuietly(PostgresServer server) {
-      try {
-        server.dropCreatedDatabases();
-      } catch (IllegalStateException e) {
-        LOG.debug("Couldn't drop every database Mimeo created", e);
-      }
-    }
+    static final PostgresServer SERVER =
+        start(ServerSettings.load(), Runtime.getRuntime()::addShutdownHook);
   }
 }

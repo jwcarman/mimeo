@@ -63,15 +63,10 @@ public final class PostgresServer {
 
   /** A started container, handed to the caller; one that fails to start is closed at once. */
   private static PostgreSQLContainer started(ServerSettings settings) {
-    var container =
-        new PostgreSQLContainer(settings.image())
-            .withCommand(
-                "postgres",
-                "-c",
-                "fsync=off",
-                "-c",
-                "max_connections=" + settings.maxConnections());
+    var container = new PostgreSQLContainer(settings.image());
     try {
+      container.withCommand(
+          "postgres", "-c", "fsync=off", "-c", "max_connections=" + settings.maxConnections());
       container.start();
     } catch (RuntimeException e) {
       container.close();
