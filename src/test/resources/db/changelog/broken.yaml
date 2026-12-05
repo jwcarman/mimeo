@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - changeSet:
+      id: broken
+      author: mimeo
+      changes:
+        - sql:
+            sql: THIS IS NOT SQL

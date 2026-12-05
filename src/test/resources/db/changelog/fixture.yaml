@@ -1,0 +1,22 @@
+databaseChangeLog:
+  - changeSet:
+      id: greeting
+      author: mimeo
+      changes:
+        - createTable:
+            tableName: greeting
+            columns:
+              - column:
+                  name: text
+                  type: varchar(40)
+  - changeSet:
+      id: extra
+      author: mimeo
+      context: extra
+      changes:
+        - createTable:
+            tableName: extra
+            columns:
+              - column:
+                  name: id
+                  type: integer

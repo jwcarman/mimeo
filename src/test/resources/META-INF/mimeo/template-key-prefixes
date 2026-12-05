@@ -1,0 +1,2 @@
+# The fake library reads these properties, so they change what its migration does.
+fake.library.

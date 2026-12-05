@@ -1,0 +1,52 @@
+/*
+ * Copyright © 2026 James Carman
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package org.jwcarman.mimeo.fixture;
+
+import javax.sql.DataSource;
+
+import org.springframework.beans.factory.InitializingBean;
+import org.springframework.boot.autoconfigure.AutoConfiguration;
+import org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration;
+import org.springframework.context.annotation.Bean;
+import org.springframework.jdbc.core.JdbcTemplate;
+
+/**
+ * A library that migrates its own table, the way migratory does: listed in Spring Boot's and in
+ * Mimeo's imports files, so the application and its template both run it.
+ */
+@AutoConfiguration(after = DataSourceAutoConfiguration.class)
+public class FakeLibraryMigrationAutoConfiguration {
+
+  @Bean
+  FakeLibraryMigration fakeLibraryMigration(DataSource dataSource) {
+    return new FakeLibraryMigration(dataSource);
+  }
+
+  /** Creates {@code library_table}. */
+  public static final class FakeLibraryMigration implements InitializingBean {
+
+    private final DataSource dataSource;
+
+    FakeLibraryMigration(DataSource dataSource) {
+      this.dataSource = dataSource;
+    }
+
+    @Override
+    public void afterPropertiesSet() {
+      new JdbcTemplate(dataSource).execute("CREATE TABLE IF NOT EXISTS library_table (id integer)");
+    }
+  }
+}
