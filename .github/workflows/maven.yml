@@ -1,9 +1,6 @@
 name: CI with Maven
 
 on:
-  # Keeps the SonarCloud token alive: a token that goes unused for a month expires.
-  schedule:
-    - cron: '0 9 1,15 * *'
   push:
     branches: [ "main" ]
   pull_request:
@@ -35,6 +32,10 @@ jobs:
   build:
     needs: checks
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # lets the job request a GitHub OIDC token for secretless SonarQube Cloud analysis
+      id-token: write
     steps:
     - name: Checkout Code
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -46,14 +47,26 @@ jobs:
         java-version: '25'
         distribution: 'liberica'
         cache: maven
-    # Sonar runs once the SonarCloud project exists and its token is a repository secret.
+    - name: Cache SonarQube packages
+      uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+      with:
+        path: ~/.sonar/cache
+        key: ${{ runner.os }}-sonar
+        restore-keys: ${{ runner.os }}-sonar
+    # Secretless: GitHub's OIDC token is exchanged for a short-lived token scoped to this project.
+    # Fork PRs get no id-token permission, so they build without the analysis instead of failing.
+    - name: Authenticate to SonarQube Cloud
+      id: auth
+      if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+      uses: SonarSource/sonarqube-auth-action@b372e2c2930aadfcc4f4399446da1e12772709ad # v1.2
     - name: Build with Maven
       env:
-        SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        SONAR_ORGANIZATION: ${{ steps.auth.outputs.organization }}
+        SONAR_PROJECT_KEY: ${{ steps.auth.outputs.project-key }}
       run: |
-        if [ -n "$SONAR_TOKEN" ]; then
-          mvn -Pci -B verify sonar:sonar
+        if [ "${{ steps.auth.outcome }}" = "success" ]; then
+          mvn -Pci -B verify sonar:sonar -Dsonar.organization="$SONAR_ORGANIZATION" -Dsonar.projectKey="$SONAR_PROJECT_KEY"
         else
-          echo "::notice::SONAR_TOKEN is not set; building without the SonarCloud analysis"
+          echo "::notice::No SonarQube Cloud token for this run; building without the analysis"
           mvn -Pci -B verify
         fi
