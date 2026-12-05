@@ -1,0 +1,59 @@
+name: CI with Maven
+
+on:
+  # Keeps the SonarCloud token alive: a token that goes unused for a month expires.
+  schedule:
+    - cron: '0 9 1,15 * *'
+  push:
+    branches: [ "main" ]
+  pull_request:
+    types:
+      - opened
+      - synchronize
+      - reopened
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+
+jobs:
+  # First and fast: a formatting slip or a missing license header fails here, and the build never starts.
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - name: Set up JDK 25
+      uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+      with:
+        java-version: '25'
+        distribution: 'liberica'
+        cache: maven
+    - name: Check formatting and license headers
+      run: mvn -B -Plicense spotless:check license:check
+
+  build:
+    needs: checks
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        fetch-depth: 0
+    - name: Set up JDK 25
+      uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+      with:
+        java-version: '25'
+        distribution: 'liberica'
+        cache: maven
+    # Sonar runs once the SonarCloud project exists and its token is a repository secret.
+    - name: Build with Maven
+      env:
+        SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      run: |
+        if [ -n "$SONAR_TOKEN" ]; then
+          mvn -Pci -B verify sonar:sonar
+        else
+          echo "::notice::SONAR_TOKEN is not set; building without the SonarCloud analysis"
+          mvn -Pci -B verify
+        fi

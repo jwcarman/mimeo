@@ -1,0 +1,17 @@
+target/
+.idea/
+*.iml
+.DS_Store
+*.log
+.classpath
+.project
+.settings/
+.worktrees/
+logs/
+
+# superpowers implementation plans are local execution scripts; specs are tracked
+docs/superpowers/plans/
+
+# superpowers working files (SDD ledgers, briefs, review packages)
+.superpowers/
+
