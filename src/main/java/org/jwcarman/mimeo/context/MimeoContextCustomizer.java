@@ -38,6 +38,9 @@ final class MimeoContextCustomizer implements ContextCustomizer {
   public void customizeContext(
       ConfigurableApplicationContext context, MergedContextConfiguration configuration) {
     var environment = context.getEnvironment();
+    ConflictingSettings.checkAot();
+    ConflictingSettings.checkProperties(environment);
+    context.addBeanFactoryPostProcessor(ConflictingSettings.connectionDetailsCheck());
     var copy = Templates.copyOf(environment);
     var server = Servers.server();
     var sources = environment.getPropertySources();
