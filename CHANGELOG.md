@@ -6,6 +6,8 @@ All notable changes to mimeo are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-05
+
 ### Added
 
 - `@MimeoDatabase` gives a Spring test context its own copy of a Postgres template database,
@@ -24,3 +26,6 @@ All notable changes to mimeo are documented here. The format follows
 ### Requirements
 
 - Java 25, Spring Boot 4.1 or later, Testcontainers 2, PostgreSQL 13 or later.
+
+[Unreleased]: https://github.com/jwcarman/mimeo/compare/0.1.0...HEAD
+[0.1.0]: https://github.com/jwcarman/mimeo/releases/tag/0.1.0

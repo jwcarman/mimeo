@@ -22,7 +22,7 @@ connection pool: Mimeo only sets `spring.datasource.url`, `username` and `passwo
 <dependency>
   <groupId>org.jwcarman.mimeo</groupId>
   <artifactId>mimeo</artifactId>
-  <version>${mimeo.version}</version>
+  <version>0.1.0</version>
   <scope>test</scope>
 </dependency>
 ```
