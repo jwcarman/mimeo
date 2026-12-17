@@ -1,0 +1,24 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/jwcarman/mimeo",
+  "projectTitle": "Mimeo (a migrated Postgres copy for every Spring test context)",
+  "description": "Mimeo (org.jwcarman.mimeo) is a test-scoped library for Spring Boot 4.1+ and Java 25 on PostgreSQL. It starts one Postgres per test JVM (a Testcontainers container or an existing server), migrates a template database once with the application's own Liquibase auto-configuration, and gives each Spring test context its own copy (CREATE DATABASE ... TEMPLATE ...) in milliseconds, setting only spring.datasource.url, username and password so the application keeps its own data source and pool.",
+  "folders": [
+    "docs"
+  ],
+  "excludeFolders": [
+    "docs/stylesheets",
+    "docs/assets",
+    "docs/superpowers"
+  ],
+  "excludeFiles": [
+    "design.md"
+  ],
+  "rules": [
+    "Add org.jwcarman.mimeo:mimeo at test scope and put @MimeoDatabase on the @SpringBootTest class, a superclass or an annotation of your own; tests that share a Spring context share its database.",
+    "Mimeo sets only spring.datasource.url, username and password: keep the application's own DataSource and pool, and don't start a Postgres container of your own for these tests.",
+    "Don't use @ServiceConnection or a JdbcConnectionDetails bean, and don't set spring.liquibase.url, user or password, in a context Mimeo serves: the context fails to start, because the application or Liquibase would use another database.",
+    "Server settings (mimeo.postgres.image, mimeo.server.url, username, password) are system properties, environment variables or src/test/resources/mimeo.properties, never application.properties.",
+    "In a test that starts the application itself, call Mimeo.newDatabase() and pass its url(), username() and password() as --spring.datasource.* arguments."
+  ]
+}
