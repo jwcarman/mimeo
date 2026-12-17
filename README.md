@@ -5,7 +5,19 @@
   </picture>
 </h1>
 
+[![CI](https://github.com/jwcarman/mimeo/actions/workflows/maven.yml/badge.svg)](https://github.com/jwcarman/mimeo/actions/workflows/maven.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/org.jwcarman.mimeo/mimeo)](https://central.sonatype.com/namespace/org.jwcarman.mimeo)
+[![Javadoc](https://img.shields.io/badge/javadoc-API-blue)](https://jwcarman.org/mimeo/api/latest/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![Java](https://img.shields.io/badge/dynamic/xml?url=https://raw.githubusercontent.com/jwcarman/mimeo/main/pom.xml&query=//*[local-name()='java.release']/text()&label=Java&color=orange)](https://github.com/jwcarman/mimeo/blob/main/pom.xml)
+[![CodeQL](https://github.com/jwcarman/mimeo/actions/workflows/codeql.yml/badge.svg)](https://github.com/jwcarman/mimeo/actions/workflows/codeql.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/jwcarman/mimeo/badge)](https://scorecard.dev/viewer/?uri=github.com/jwcarman/mimeo)
+
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_mimeo&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=jwcarman_mimeo)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_mimeo&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=jwcarman_mimeo)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_mimeo&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=jwcarman_mimeo)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_mimeo&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=jwcarman_mimeo)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=jwcarman_mimeo&metric=coverage)](https://sonarcloud.io/summary/new_code?id=jwcarman_mimeo)
 
 A migrated Postgres copy for every Spring test context, from one template migrated once.
 
