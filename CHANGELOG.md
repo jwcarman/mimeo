@@ -6,6 +6,20 @@ All notable changes to mimeo are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-17
+
+No API changes since 0.1.0.
+
+### Changed
+
+- The pom is built on `org.jwcarman:oss-parent` and declares the libraries mimeo uses directly
+  (Spring Boot, Spring Framework, Testcontainers) rather than relying on transitive ones.
+
+### Documentation
+
+- A documentation site at https://jwcarman.org/mimeo/, with `llms.txt` for coding agents.
+- The mimeo logo in the README and on the site.
+
 ## [0.1.0] - 2026-12-05
 
 ### Added
@@ -27,5 +41,6 @@ All notable changes to mimeo are documented here. The format follows
 
 - Java 25, Spring Boot 4.1 or later, Testcontainers 2, PostgreSQL 13 or later.
 
-[Unreleased]: https://github.com/jwcarman/mimeo/compare/0.1.0...HEAD
+[Unreleased]: https://github.com/jwcarman/mimeo/compare/0.2.0...HEAD
+[0.2.0]: https://github.com/jwcarman/mimeo/releases/tag/0.2.0
 [0.1.0]: https://github.com/jwcarman/mimeo/releases/tag/0.1.0

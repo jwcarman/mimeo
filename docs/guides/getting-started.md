@@ -8,7 +8,7 @@ mimeo is a test dependency:
 <dependency>
   <groupId>org.jwcarman.mimeo</groupId>
   <artifactId>mimeo</artifactId>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
   <scope>test</scope>
 </dependency>
 ```
