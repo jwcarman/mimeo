@@ -1,0 +1,54 @@
+# Mimeo
+
+> Mimeo is a test-scoped library for Spring Boot 4 on PostgreSQL that gives every Spring test context its own copy of a template database, migrated once per test run by the application's own Liquibase auto-configuration. Annotate a test with `@MimeoDatabase`, or call `Mimeo.newDatabase()` in a test that starts the application itself.
+
+Maven coordinates: `org.jwcarman.mimeo:mimeo`, at `test` scope (no BOM; one artifact). Pre-1.0:
+the API may still change; the changelog says what each version has. The rules an agent needs:
+
+- Put `@MimeoDatabase` on the `@SpringBootTest` class, a superclass, the class enclosing `@Nested`
+  tests, or an annotation of your own (it is `@Inherited`). Test classes that share a Spring
+  context share its database; a context rebuilt after `@DirtiesContext` gets a new copy.
+- Mimeo sets only `spring.datasource.url`, `username` and `password`. The application keeps its
+  own `DataSource` and connection pool: don't replace them, and don't start a Postgres container
+  of your own for these tests.
+- Don't use `@ServiceConnection` or define a `JdbcConnectionDetails` bean in a context Mimeo
+  serves, and don't set `spring.liquibase.url`, `user` or `password`: each would point the
+  application or Liquibase at another database, so the context fails to start with a message
+  naming the setting. Spring AOT processing is refused the same way.
+- Migrations are Liquibase only (Flyway is not supported yet). Each distinct migration setup (the
+  active profiles and every `spring.liquibase.*` property) gets its own template.
+- `Mimeo.newDatabase()` returns a `Mimeo.Database` record; pass `url()`, `username()` and
+  `password()` as `--spring.datasource.*` arguments when starting the application. It uses the
+  default environment's template: the class path's `application.*` files, system properties and
+  environment variables, with no profiles.
+- The server is shared by the whole JVM, so its settings are system properties, environment
+  variables or `mimeo.properties` at the root of the test class path, never `application.*`:
+  `mimeo.postgres.image` (default `postgres:17`), `mimeo.postgres.max-connections` (`200`), and
+  `mimeo.server.url`, `mimeo.server.username`, `mimeo.server.password` to use an existing server
+  instead of a Testcontainers one (for builds with no Docker).
+- Each context's Hikari pool defaults to `maximum-pool-size=4` and `minimum-idle=0`, because Spring
+  keeps every context open until the JVM exits; the test's own properties override both.
+- A library that migrates its own tables lists its auto-configuration in
+  `META-INF/spring/org.jwcarman.mimeo.MigrationAutoConfiguration.imports` (one class per line,
+  `optional:` if it may be missing), and the prefixes of properties that change what it migrates
+  in `META-INF/mimeo/template-key-prefixes`.
+- The API is the `org.jwcarman.mimeo` package: `MimeoDatabase`, `Mimeo`, `Mimeo.Database` and
+  `MigrationAutoConfiguration`. The `context`, `server` and `template` packages are internal.
+- Requirements: Java 25, Spring Boot 4.1 or later, Testcontainers 2, PostgreSQL 13 or later.
+
+## Setup
+
+- [Getting Started](https://jwcarman.org/mimeo/guides/getting-started/index.md): the dependency, `@MimeoDatabase`, `Mimeo.newDatabase()`, requirements
+
+## Using it
+
+- [Templates](https://jwcarman.org/mimeo/guides/templates/index.md): when a new template is built, and libraries that migrate their own tables
+- [Configuration](https://jwcarman.org/mimeo/guides/configuration/index.md): the server's settings, an external server, the connection pool
+- [What It Refuses](https://jwcarman.org/mimeo/guides/what-it-refuses/index.md): the settings that fail a context's startup, and why
+
+## Optional
+
+- [Claude Code skill](https://github.com/jwcarman/mimeo/blob/main/skills/mimeo/SKILL.md): setup, the recipe for a project's integration tests, and the mistakes to avoid, for coding agents
+- [Compared with Zonky](https://jwcarman.org/mimeo/guides/alternatives/index.md): Mimeo compared with Zonky's embedded-database-spring-test
+- [Changelog](https://github.com/jwcarman/mimeo/blob/main/CHANGELOG.md): what each version has
+- [Every page in one file](https://jwcarman.org/mimeo/llms-full.txt)
