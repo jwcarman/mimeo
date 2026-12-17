@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 8 104 104" width="32" height="32" role="img" aria-labelledby="t">
+  <title id="t">mimeo</title>
+  <defs>
+    <mask id="m0" maskUnits="userSpaceOnUse" x="-20" y="-20" width="440" height="160"><rect x="-20" y="-20" width="440" height="160" fill="#fff"/><path d="M20 80 V44 M20 50 Q20 32 36 32 Q50 32 50 46 V80 M50 46 Q50 32 64 32 Q80 32 80 46 V80" transform="translate(0 7)" fill="none" stroke="#000" stroke-width="23" stroke-linejoin="round"/><path d="M20 80 V44 M20 50 Q20 32 36 32 Q50 32 50 46 V80 M50 46 Q50 32 64 32 Q80 32 80 46 V80" transform="translate(-7 14)" fill="none" stroke="#000" stroke-width="23" stroke-linejoin="round"/></mask>
+    <mask id="m1" maskUnits="userSpaceOnUse" x="-20" y="-20" width="440" height="160"><rect x="-20" y="-20" width="440" height="160" fill="#fff"/><path d="M20 80 V44 M20 50 Q20 32 36 32 Q50 32 50 46 V80 M50 46 Q50 32 64 32 Q80 32 80 46 V80" transform="translate(-7 14)" fill="none" stroke="#000" stroke-width="23" stroke-linejoin="round"/></mask>
+  </defs>
+  <g fill="none" stroke-width="15" stroke-linejoin="round">
+    <g mask="url(#m0)"><path d="M20 80 V44 M20 50 Q20 32 36 32 Q50 32 50 46 V80 M50 46 Q50 32 64 32 Q80 32 80 46 V80" transform="translate(7 0)" stroke="#f2a93b"/></g>
+    <g mask="url(#m1)"><path d="M20 80 V44 M20 50 Q20 32 36 32 Q50 32 50 46 V80 M50 46 Q50 32 64 32 Q80 32 80 46 V80" transform="translate(0 7)" stroke="#5565d0"/></g>
+    <path d="M20 80 V44 M20 50 Q20 32 36 32 Q50 32 50 46 V80 M50 46 Q50 32 64 32 Q80 32 80 46 V80" transform="translate(-7 14)" stroke="#9aa6f0"/>
+  </g>
+</svg>
