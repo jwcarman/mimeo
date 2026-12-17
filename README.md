@@ -1,4 +1,9 @@
-# mimeo
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo/lockup-dark.svg">
+    <img alt="mimeo" src="docs/assets/logo/lockup.svg" width="420">
+  </picture>
+</h1>
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
