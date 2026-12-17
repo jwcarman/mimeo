@@ -1,0 +1,1190 @@
+classPath:
+- {name: org.jwcarman.mimeo.MigrationAutoConfiguration, hash: 210740412, hierarchicalHash: c8fa4bc}
+- {name: org.jwcarman.mimeo.Mimeo, hash: 3786427411, hierarchicalHash: e1b04c13}
+- {name: org.jwcarman.mimeo.Mimeo$Database, hash: 2588768070, hierarchicalHash: 17bfdc359}
+- {name: org.jwcarman.mimeo.MimeoDatabase, hash: 2527628300, hierarchicalHash: 96a88c0c}
+- {name: org.jwcarman.mimeo.MimeoNewDatabaseIT, hash: 1599574498, hierarchicalHash: 5f5791e2}
+- {name: org.jwcarman.mimeo.context.ConflictingSettings, hash: 1703508173, hierarchicalHash: 658978cd}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT, hash: 1208617195, hierarchicalHash: 480a08eb}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT$Aot, hash: 1418773584, hierarchicalHash: 9c9acd3b}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT$ConnectionDetails, hash: 3210352040,
+  hierarchicalHash: '107641e93'}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT$ConnectionDetailsConfiguration,
+  hash: 2815767470, hierarchicalHash: efdf3c99}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT$ConnectionDetailsConfiguration$1,
+  hash: 585401795, hierarchicalHash: cab9b971}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT$LiquibasePassword, hash: 1782503823,
+  hierarchicalHash: b248e27a}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT$LiquibaseUrl, hash: 1252711398,
+  hierarchicalHash: 92b4e4d1}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT$LiquibaseUser, hash: 2823017525,
+  hierarchicalHash: f04ddd20}
+- {name: org.jwcarman.mimeo.context.ConflictingSettingsIT$Plain, hash: 2519123860, hierarchicalHash: de30d07f}
+- {name: org.jwcarman.mimeo.context.MimeoContextCustomizer, hash: 1105501801, hierarchicalHash: 41e49e69}
+- {name: org.jwcarman.mimeo.context.MimeoContextCustomizerFactory, hash: 2070643700,
+  hierarchicalHash: 7b6b83f4}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT, hash: 1171752420, hierarchicalHash: 45d785e4}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$A_test_slice, hash: 1056316454,
+  hierarchicalHash: 84cda20a}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$An_annotated_context, hash: 3495095514,
+  hierarchicalHash: 1162a72be}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$An_unannotated_context, hash: 1059353526,
+  hierarchicalHash: 84fbf99a}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Annotated, hash: 372225037, hierarchicalHash: 5c0739f1}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Base, hash: 3488469044, hierarchicalHash: 115c55618}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Contexts, hash: 882206647, hierarchicalHash: 7a6ced9b}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Dirtied, hash: 1440929123, hierarchicalHash: 9bba5b47}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Enclosing, hash: 2313286056, hierarchicalHash: cfb9778c}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Enclosing$Inner, hash: 3179404289,
+  hierarchicalHash: 14763cda9}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Finding_the_annotation, hash: 555677186,
+  hierarchicalHash: 66f67be6}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$FixtureTest, hash: 738506782, hierarchicalHash: 71dc3e02}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$MetaAnnotated, hash: 1370935837,
+  hierarchicalHash: '978e5801'}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$OwnPoolSize, hash: 2098979476, hierarchicalHash: c2f36878}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$SameAsAnnotated, hash: 2674571985,
+  hierarchicalHash: e54240b5}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Slice, hash: 1269417751, hierarchicalHash: 91814cfb}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Subclass, hash: 1733536726, hierarchicalHash: 17d1901ee}
+- {name: org.jwcarman.mimeo.context.MimeoDatabaseIT$Unannotated, hash: 3377515064, hierarchicalHash: 10f28501c}
+- {name: org.jwcarman.mimeo.fixture.FakeLibraryMigrationAutoConfiguration, hash: 3650829572,
+  hierarchicalHash: d99b3d04}
+- {name: org.jwcarman.mimeo.fixture.FakeLibraryMigrationAutoConfiguration$FakeLibraryMigration,
+  hash: 2185824801, hierarchicalHash: 15be44725}
+- {name: org.jwcarman.mimeo.fixture.FixtureApplication, hash: 337802393, hierarchicalHash: '14227499'}
+- {name: org.jwcarman.mimeo.server.DatabaseNames, hash: 2678406624, hierarchicalHash: 9fa53de0}
+- {name: org.jwcarman.mimeo.server.DatabaseNamesTest, hash: 452923121, hierarchicalHash: 1aff0ef1}
+- {name: org.jwcarman.mimeo.server.PostgresServer, hash: 856853361, hierarchicalHash: 33128b71}
+- {name: org.jwcarman.mimeo.server.PostgresServerIT, hash: 208400221, hierarchicalHash: c6bef5d}
+- {name: org.jwcarman.mimeo.server.PostgresServerIT$When_the_server_is_a_container,
+  hash: 3966444517, hierarchicalHash: f8d71342}
+- {name: org.jwcarman.mimeo.server.PostgresServerIT$When_the_server_is_external, hash: 3262136341,
+  hierarchicalHash: cedc2f72}
+- {name: org.jwcarman.mimeo.server.ServerSettings, hash: 1713529857, hierarchicalHash: '66226401'}
+- {name: org.jwcarman.mimeo.server.ServerSettings$External, hash: 518235320, hierarchicalHash: 850608b9}
+- {name: org.jwcarman.mimeo.server.ServerSettings$Sources, hash: 339430882, hierarchicalHash: 7a5db1e3}
+- {name: org.jwcarman.mimeo.server.ServerSettingsTest, hash: 1921412402, hierarchicalHash: 72866d32}
+- {name: org.jwcarman.mimeo.server.ServerSettingsTest$When_nothing_is_set, hash: 2621586406,
+  hierarchicalHash: 10ec8a918}
+- {name: org.jwcarman.mimeo.server.ServerSettingsTest$When_the_server_is_set, hash: 1006713307,
+  hierarchicalHash: ae87a70d}
+- {name: org.jwcarman.mimeo.server.Servers, hash: 3701243820, hierarchicalHash: dc9c7fac}
+- {name: org.jwcarman.mimeo.server.Servers$Holder, hash: 3282153889, hierarchicalHash: 1a03e314d}
+- {name: org.jwcarman.mimeo.server.ServersIT, hash: 1011304719, hierarchicalHash: 3c47490f}
+- {name: org.jwcarman.mimeo.server.ServersIT$When_the_server_is_external, hash: 1902921237,
+  hierarchicalHash: adb38f24}
+- {name: org.jwcarman.mimeo.template.DefaultEnvironment, hash: 3729970064, hierarchicalHash: de52d390}
+- {name: org.jwcarman.mimeo.template.TemplateBuilder, hash: 2812988543, hierarchicalHash: a7aacc7f}
+- {name: org.jwcarman.mimeo.template.TemplateBuilder$Migrations, hash: 3564343701, hierarchicalHash: 17c1e5e14}
+- {name: org.jwcarman.mimeo.template.TemplateKey, hash: 2495482271, hierarchicalHash: 94be099f}
+- {name: org.jwcarman.mimeo.template.TemplateKeyTest, hash: 3721963281, hierarchicalHash: ddd8a711}
+- {name: org.jwcarman.mimeo.template.Templates, hash: 198572607, hierarchicalHash: bd5fa3f}
+- {name: org.jwcarman.mimeo.template.Templates$Built, hash: 1081317706, hierarchicalHash: 4c499389}
+- {name: org.jwcarman.mimeo.template.TemplatesIT, hash: 3893029289, hierarchicalHash: e80ae9a9}
+files:
+- name: ConflictingSettings.java
+  classes:
+  - name: org.jwcarman.mimeo.context.ConflictingSettings
+    mutants:
+    - line: 39
+      method: checkAot
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_liquibase_user_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 39
+      method: checkAot
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_liquibase_user_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 47
+      method: connectionDetailsCheck
+      methodDesc: ()Lorg/springframework/beans/factory/config/BeanFactoryPostProcessor;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_liquibase_user_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 48
+      method: lambda$connectionDetailsCheck$0
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 48
+      method: lambda$connectionDetailsCheck$0
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 48
+      method: lambda$connectionDetailsCheck$0
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.IncrementsMutator
+      indexes: [53]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.MimeoDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.MimeoDatabaseIT]/[nested-class:Contexts]/[method:dirties_context_gives_a_new_database()]
+      killingTestClass: org.jwcarman.mimeo.context.MimeoDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 50
+      method: lambda$connectionDetailsCheck$0
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 50
+      method: lambda$connectionDetailsCheck$0
+      methodDesc: (Lorg/springframework/beans/factory/config/ConfigurableListableBeanFactory;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+- name: DatabaseNames.java
+  classes:
+  - name: org.jwcarman.mimeo.server.DatabaseNames
+    mutants:
+    - line: 33
+      method: template
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.DatabaseNamesTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.DatabaseNamesTest]/[method:template_names_are_mimeo_t_and_twelve_hex()]
+      killingTestClass: org.jwcarman.mimeo.server.DatabaseNamesTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.DatabaseNamesTest,
+        org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 38
+      method: copy
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.DatabaseNamesTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.DatabaseNamesTest]/[method:copy_names_are_mimeo_and_twelve_hex()]
+      killingTestClass: org.jwcarman.mimeo.server.DatabaseNamesTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.DatabaseNamesTest,
+        org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 43
+      method: randomHex
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.DatabaseNamesTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.DatabaseNamesTest]/[method:names_do_not_repeat()]
+      killingTestClass: org.jwcarman.mimeo.server.DatabaseNamesTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.DatabaseNamesTest,
+        org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 44
+      method: randomHex
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.DatabaseNamesTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.DatabaseNamesTest]/[method:template_names_are_mimeo_t_and_twelve_hex()]
+      killingTestClass: org.jwcarman.mimeo.server.DatabaseNamesTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.DatabaseNamesTest,
+        org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+- name: DefaultEnvironment.java
+  classes:
+  - name: org.jwcarman.mimeo.template.DefaultEnvironment
+    mutants:
+    - line: 34
+      method: create
+      methodDesc: ()Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+    - line: 35
+      method: create
+      methodDesc: ()Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:a_liquibase_url_in_the_default_environment_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+- name: Mimeo.java
+  classes:
+  - name: org.jwcarman.mimeo.Mimeo
+    mutants:
+    - line: 44
+      method: newDatabase
+      methodDesc: ()Lorg/jwcarman/mimeo/Mimeo$Database;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+- name: MimeoContextCustomizer.java
+  classes:
+  - name: org.jwcarman.mimeo.context.MimeoContextCustomizer
+    mutants:
+    - line: 41
+      method: customizeContext
+      methodDesc: (Lorg/springframework/context/ConfigurableApplicationContext;Lorg/springframework/test/context/MergedContextConfiguration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_liquibase_user_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 42
+      method: customizeContext
+      methodDesc: (Lorg/springframework/context/ConfigurableApplicationContext;Lorg/springframework/test/context/MergedContextConfiguration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_liquibase_user_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 46
+      method: customizeContext
+      methodDesc: (Lorg/springframework/context/ConfigurableApplicationContext;Lorg/springframework/test/context/MergedContextConfiguration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [56]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 53
+      method: customizeContext
+      methodDesc: (Lorg/springframework/context/ConfigurableApplicationContext;Lorg/springframework/test/context/MergedContextConfiguration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [75]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 67
+      method: equals
+      methodDesc: (Ljava/lang/Object;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.MimeoDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.MimeoDatabaseIT]/[nested-class:Contexts]/[method:two_classes_with_the_same_configuration_share_one_context_and_database()]
+      killingTestClass: org.jwcarman.mimeo.context.MimeoDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 67
+      method: equals
+      methodDesc: (Ljava/lang/Object;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 72
+      method: hashCode
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [5]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+- name: MimeoContextCustomizerFactory.java
+  classes:
+  - name: org.jwcarman.mimeo.context.MimeoContextCustomizerFactory
+    mutants:
+    - line: 32
+      method: createContextCustomizer
+      methodDesc: (Ljava/lang/Class;Ljava/util/List;)Lorg/springframework/test/context/ContextCustomizer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.MimeoDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.MimeoDatabaseIT]/[nested-class:An_annotated_context]/[method:the_application_keeps_its_hikari_pool()]
+      killingTestClass: org.jwcarman.mimeo.context.MimeoDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+    - line: 32
+      method: createContextCustomizer
+      methodDesc: (Ljava/lang/Class;Ljava/util/List;)Lorg/springframework/test/context/ContextCustomizer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_liquibase_user_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.context.ConflictingSettingsIT, org.jwcarman.mimeo.context.MimeoDatabaseIT]
+- name: PostgresServer.java
+  classes:
+  - name: org.jwcarman.mimeo.server.PostgresServer
+    mutants:
+    - line: 60
+      method: container
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;)Lorg/jwcarman/mimeo/server/PostgresServer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_a_container]/[method:starts_the_configured_image_with_the_configured_connection_limit()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT]
+    - line: 70
+      method: started
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;)Lorg/testcontainers/postgresql/PostgreSQLContainer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_a_container]/[method:starts_the_configured_image_with_the_configured_connection_limit()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT]
+    - line: 72
+      method: started
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;)Lorg/testcontainers/postgresql/PostgreSQLContainer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [56]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT]
+    - line: 75
+      method: started
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;)Lorg/testcontainers/postgresql/PostgreSQLContainer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_a_container]/[method:starts_the_configured_image_with_the_configured_connection_limit()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT]
+    - line: 80
+      method: external
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings$External;)Lorg/jwcarman/mimeo/server/PostgresServer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_external]/[method:url_of_replaces_only_the_database()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 86
+      method: urlOf
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_refused_context_creates_no_database()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 86
+      method: urlOf
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_refused_context_creates_no_database()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 87
+      method: urlOf
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_refused_context_creates_no_database()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 87
+      method: urlOf
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_refused_context_creates_no_database()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 88
+      method: urlOf
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_external]/[method:url_of_replaces_only_the_database()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 88
+      method: urlOf
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [53]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_external]/[method:url_of_replaces_only_the_database()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 92
+      method: username
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 96
+      method: password
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 101
+      method: isExternal
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServersIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServersIT]/[nested-class:When_the_server_is_external]/[method:a_shutdown_hook_drops_the_databases_mimeo_created()]
+      killingTestClass: org.jwcarman.mimeo.server.ServersIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 101
+      method: isExternal
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_a_container]/[method:starts_the_configured_image_with_the_configured_connection_limit()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 106
+      method: createDatabase
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_external]/[method:creates_and_copies_databases_on_that_server()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.server.ServersIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 112
+      method: copyDatabase
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 123
+      method: dropCreatedDatabases
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [20]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 124
+      method: dropCreatedDatabases
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [25]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 128
+      method: dropCreatedDatabases
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [49]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_external]/[method:drop_created_databases_drops_them_even_with_open_connections()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 130
+      method: dropCreatedDatabases
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [60]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServersIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServersIT]/[nested-class:When_the_server_is_external]/[method:the_shutdown_hook_ignores_a_server_that_is_already_gone()]
+      killingTestClass: org.jwcarman.mimeo.server.ServersIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServersIT]
+    - line: 130
+      method: dropCreatedDatabases
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [60]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServersIT]
+    - line: 133
+      method: dropCreatedDatabases
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [71]
+      status: NO_COVERAGE
+      coveringTestClasses: []
+    - line: 137
+      method: dropCreatedDatabases
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [80]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 137
+      method: dropCreatedDatabases
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [80]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.PostgresServerIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.PostgresServerIT]/[nested-class:When_the_server_is_external]/[method:drops_only_what_it_created()]
+      killingTestClass: org.jwcarman.mimeo.server.PostgresServerIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.PostgresServerIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 152
+      method: checked
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.server.ServersIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 152
+      method: checked
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.server.ServersIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 155
+      method: checked
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.server.PostgresServerIT,
+        org.jwcarman.mimeo.server.ServersIT, org.jwcarman.mimeo.template.TemplatesIT]
+- name: ServerSettings.java
+  classes:
+  - name: org.jwcarman.mimeo.server.ServerSettings
+    mutants:
+    - line: 63
+      method: load
+      methodDesc: ()Lorg/jwcarman/mimeo/server/ServerSettings;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [17]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+    - line: 64
+      method: load
+      methodDesc: ()Lorg/jwcarman/mimeo/server/ServerSettings;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [24]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+    - line: 82
+      method: lambda$load$1
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings$Sources;Ljava/lang/String;)Lorg/jwcarman/mimeo/server/ServerSettings$External;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:environment_names_are_upper_snake_case()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 86
+      method: load
+      methodDesc: (Ljava/util/Map;Ljava/util/Map;Ljava/util/Properties;)Lorg/jwcarman/mimeo/server/ServerSettings;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [59]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:a_blank_url_means_no_external_server()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 93
+      method: file
+      methodDesc: ()Ljava/util/Properties;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [21]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+    - line: 93
+      method: file
+      methodDesc: ()Ljava/util/Properties;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [21]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+    - line: 94
+      method: file
+      methodDesc: ()Ljava/util/Properties;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [26]
+      status: NO_COVERAGE
+      coveringTestClasses: []
+    - line: 99
+      method: file
+      methodDesc: ()Ljava/util/Properties;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [76]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+  - name: org.jwcarman.mimeo.server.ServerSettings$Sources
+    mutants:
+    - line: 106
+      method: get
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:environment_names_are_upper_snake_case()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 107
+      method: lambda$get$0
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:environment_names_are_upper_snake_case()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 108
+      method: lambda$get$1
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:system_property_beats_environment_beats_file()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 112
+      method: required
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:environment_names_are_upper_snake_case()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 115
+      method: lambda$required$0
+      methodDesc: (Ljava/lang/String;)Ljava/lang/IllegalStateException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:a_url_without_username_or_password_fails()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 125
+      method: environmentName
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:environment_names_are_upper_snake_case()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 129
+      method: lambda$nonBlank$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:environment_names_are_upper_snake_case()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 129
+      method: lambda$nonBlank$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:a_blank_url_means_no_external_server()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServerSettingsTest]
+    - line: 129
+      method: nonBlank
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServerSettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServerSettingsTest]/[nested-class:When_the_server_is_set]/[method:environment_names_are_upper_snake_case()]
+      killingTestClass: org.jwcarman.mimeo.server.ServerSettingsTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.ServerSettingsTest]
+- name: Servers.java
+  classes:
+  - name: org.jwcarman.mimeo.server.Servers
+    mutants:
+    - line: 32
+      method: server
+      methodDesc: ()Lorg/jwcarman/mimeo/server/PostgresServer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 40
+      method: start
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;Ljava/util/function/Consumer;)Lorg/jwcarman/mimeo/server/PostgresServer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 40
+      method: start
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;Ljava/util/function/Consumer;)Lorg/jwcarman/mimeo/server/PostgresServer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServersIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServersIT]/[nested-class:When_the_server_is_external]/[method:the_shutdown_hook_ignores_a_server_that_is_already_gone()]
+      killingTestClass: org.jwcarman.mimeo.server.ServersIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.server.ServersIT]
+    - line: 41
+      method: start
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;Ljava/util/function/Consumer;)Lorg/jwcarman/mimeo/server/PostgresServer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [11]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT]
+    - line: 46
+      method: lambda$start$0
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServersIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServersIT]/[nested-class:When_the_server_is_external]/[method:a_shutdown_hook_drops_the_databases_mimeo_created()]
+      killingTestClass: org.jwcarman.mimeo.server.ServersIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServersIT]
+    - line: 46
+      method: start
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;Ljava/util/function/Consumer;)Lorg/jwcarman/mimeo/server/PostgresServer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServersIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServersIT]/[nested-class:When_the_server_is_external]/[method:the_shutdown_hook_ignores_a_server_that_is_already_gone()]
+      killingTestClass: org.jwcarman.mimeo.server.ServersIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServersIT]
+    - line: 47
+      method: start
+      methodDesc: (Lorg/jwcarman/mimeo/server/ServerSettings;Ljava/util/function/Consumer;)Lorg/jwcarman/mimeo/server/PostgresServer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServersIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServersIT]/[nested-class:When_the_server_is_external]/[method:the_shutdown_hook_ignores_a_server_that_is_already_gone()]
+      killingTestClass: org.jwcarman.mimeo.server.ServersIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServersIT]
+    - line: 52
+      method: dropQuietly
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.server.ServersIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.server.ServersIT]/[nested-class:When_the_server_is_external]/[method:a_shutdown_hook_drops_the_databases_mimeo_created()]
+      killingTestClass: org.jwcarman.mimeo.server.ServersIT
+      coveringTestClasses: [org.jwcarman.mimeo.server.ServersIT]
+- name: TemplateBuilder.java
+  classes:
+  - name: org.jwcarman.mimeo.template.TemplateBuilder
+    mutants:
+    - line: 47
+      method: migrate
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:building_a_template_logs_no_warnings(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 48
+      method: migrate
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:a_failed_template_fails_every_request_with_the_same_cause()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 49
+      method: migrate
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:a_failed_template_fails_every_request_with_the_same_cause()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 57
+      method: environment
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [17]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 59
+      method: lambda$environment$1
+      methodDesc: (Lorg/springframework/core/env/PropertySource;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:building_a_template_logs_no_warnings(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 59
+      method: lambda$environment$1
+      methodDesc: (Lorg/springframework/core/env/PropertySource;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [15]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 60
+      method: environment
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:building_a_template_logs_no_warnings(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 61
+      method: environment
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [63]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:building_a_template_logs_no_warnings(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 68
+      method: environment
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [69]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 69
+      method: environment
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [75]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 70
+      method: environment
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [79]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 71
+      method: environment
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Ljava/lang/String;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/springframework/core/env/ConfigurableEnvironment;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [83]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:building_a_template_logs_no_warnings(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+- name: TemplateKey.java
+  classes:
+  - name: org.jwcarman.mimeo.template.TemplateKey
+    mutants:
+    - line: 58
+      method: of
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/TemplateKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [44]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 58
+      method: of
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/TemplateKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [44]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 60
+      method: of
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/TemplateKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [77]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 60
+      method: of
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/TemplateKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [77]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:an_unrelated_property_does_not_change_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 67
+      method: of
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/TemplateKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [112]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 74
+      method: contributedPrefixes
+      methodDesc: ()Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 74
+      method: contributedPrefixes
+      methodDesc: ()Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 80
+      method: contributedPrefixes
+      methodDesc: ()Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [50]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 86
+      method: read
+      methodDesc: (Ljava/net/URL;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 89
+      method: lambda$read$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 89
+      method: lambda$read$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 89
+      method: lambda$read$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplateKeyTest.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplateKeyTest]/[method:a_prefix_a_library_contributes_changes_the_key()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplateKeyTest
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 89
+      method: lambda$read$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 89
+      method: lambda$read$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_connection_details_bean_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplateKeyTest,
+        org.jwcarman.mimeo.template.TemplatesIT]
+- name: Templates.java
+  classes:
+  - name: org.jwcarman.mimeo.template.Templates
+    mutants:
+    - line: 43
+      method: copyOf
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:a_liquibase_url_in_the_default_environment_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 47
+      method: copyOf
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:a_failed_template_fails_every_request_with_the_same_cause()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 47
+      method: copyOf
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 52
+      method: copyOf
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [53]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 53
+      method: copyOf
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [57]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:the_database_is_migrated()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 59
+      method: refuseOwnLiquibaseConnection
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.MimeoNewDatabaseIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.MimeoNewDatabaseIT]/[method:a_liquibase_url_in_the_default_environment_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.MimeoNewDatabaseIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 59
+      method: refuseOwnLiquibaseConnection
+      methodDesc: (Lorg/springframework/core/env/ConfigurableEnvironment;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.context.ConflictingSettingsIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.context.ConflictingSettingsIT]/[method:a_liquibase_user_is_refused()]
+      killingTestClass: org.jwcarman.mimeo.context.ConflictingSettingsIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.context.ConflictingSettingsIT,
+        org.jwcarman.mimeo.context.MimeoDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 71
+      method: build
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/Templates$Built;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:building_a_template_logs_no_warnings(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 72
+      method: build
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/Templates$Built;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:a_failed_template_fails_every_request_with_the_same_cause()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 73
+      method: build
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/Templates$Built;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:building_a_template_logs_no_warnings(org.springframework.boot.test.system.CapturedOutput)]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.MimeoNewDatabaseIT, org.jwcarman.mimeo.template.TemplatesIT]
+    - line: 75
+      method: build
+      methodDesc: (Lorg/jwcarman/mimeo/server/PostgresServer;Lorg/springframework/core/env/ConfigurableEnvironment;)Lorg/jwcarman/mimeo/template/Templates$Built;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.mimeo.template.TemplatesIT.[engine:junit-jupiter]/[class:org.jwcarman.mimeo.template.TemplatesIT]/[method:a_failed_template_fails_every_request_with_the_same_cause()]
+      killingTestClass: org.jwcarman.mimeo.template.TemplatesIT
+      coveringTestClasses: [org.jwcarman.mimeo.template.TemplatesIT]
