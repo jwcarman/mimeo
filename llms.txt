@@ -48,7 +48,6 @@ the API may still change; the changelog says what each version has. The rules an
 
 ## Optional
 
-- [Claude Code skill](https://github.com/jwcarman/mimeo/blob/main/skills/mimeo/SKILL.md): setup, the recipe for a project's integration tests, and the mistakes to avoid, for coding agents
 - [Compared with Zonky](https://jwcarman.org/mimeo/guides/alternatives/index.md): Mimeo compared with Zonky's embedded-database-spring-test
 - [Changelog](https://github.com/jwcarman/mimeo/blob/main/CHANGELOG.md): what each version has
 - [Every page in one file](https://jwcarman.org/mimeo/llms-full.txt)
