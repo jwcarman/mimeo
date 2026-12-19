@@ -123,3 +123,9 @@ A context Mimeo serves fails to start, with a message naming the setting, if:
 copies template databases, for more databases and with Flyway. It replaces the application's
 `DataSource` with an unpooled one, so tests no longer run on the application's pool; Mimeo
 leaves the data source alone and only sets its properties.
+
+## Acknowledgements
+
+Mutation testing runs on [PIT](https://pitest.org) with [Arcmutate](https://www.arcmutate.com),
+which reports surviving mutants on every pull request. Arcmutate provides mimeo's licence free
+of charge. Thank you.
