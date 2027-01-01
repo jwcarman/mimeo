@@ -32,6 +32,9 @@ mimeo starts one Postgres for the whole test run, migrates a template database i
 gives each test context its own copy (`CREATE DATABASE … TEMPLATE …`), which takes milliseconds.
 
 ```java
+import org.jwcarman.mimeo.MimeoDatabase;
+import org.springframework.boot.test.context.SpringBootTest;
+
 @SpringBootTest
 @MimeoDatabase
 abstract class AbstractIT {}

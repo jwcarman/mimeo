@@ -48,6 +48,9 @@ Annotate the test class, a base class, the class enclosing your `@Nested` tests,
 of your own:
 
 ```java
+import org.jwcarman.mimeo.MimeoDatabase;
+import org.springframework.boot.test.context.SpringBootTest;
+
 @SpringBootTest
 @MimeoDatabase
 abstract class AbstractIT {}
@@ -59,6 +62,9 @@ Test classes that share a Spring context share its database. A context rebuilt a
 A test that starts the application itself asks for a database directly:
 
 ```java
+import org.jwcarman.mimeo.Mimeo;
+import org.springframework.boot.builder.SpringApplicationBuilder;
+
 var db = Mimeo.newDatabase();
 new SpringApplicationBuilder(MyApplication.class)
     .run("--spring.datasource.url=" + db.url(),
@@ -114,8 +120,10 @@ A context Mimeo serves fails to start, with a message naming the setting, if:
 ## Requirements
 
 - Java 25, Spring Boot 4.1 or later, Testcontainers 2
-- PostgreSQL 13 or later
-- Liquibase (Flyway is not supported yet)
+- PostgreSQL 13 or later, and only PostgreSQL: not MySQL, MariaDB, H2 or any other database
+- Liquibase (Flyway is not supported yet), or no migrations at all: the template is then empty,
+  and Hibernate's `spring.jpa.hibernate.ddl-auto` builds the schema in each copy as its context
+  starts
 
 ## Compared with Zonky
 
