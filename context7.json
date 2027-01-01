@@ -1,6 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "url": "https://context7.com/jwcarman/mimeo",
+  "public_key": "pk_teuqTJ1f9Z3tSlPtgF1K9",
   "projectTitle": "Mimeo (a migrated Postgres copy for every Spring test context)",
   "description": "Mimeo (org.jwcarman.mimeo) is a test-scoped library for Spring Boot 4.1+ and Java 25 on PostgreSQL. It starts one Postgres per test JVM (a Testcontainers container or an existing server), migrates a template database once with the application's own Liquibase auto-configuration, and gives each Spring test context its own copy (CREATE DATABASE ... TEMPLATE ...) in milliseconds, setting only spring.datasource.url, username and password so the application keeps its own data source and pool.",
   "folders": [
